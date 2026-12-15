@@ -2,9 +2,9 @@
 
 **COMP7607 | Team 52 | 15 December 2026**
 
-Pan Yuxuan  Sun Chenrui  Li Jiaying 
+Pan Yuxuan  Sun Chenrui  Li Jiaying
 
-Tang Zekun  Zhang Ziwei 
+Tang Zekun  Zhang Ziwei
 
 # Abstract
 

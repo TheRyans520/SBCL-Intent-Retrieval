@@ -1,4 +1,2 @@
-* text=auto
-*.npz binary
-*.png binary
-*.pdf binary
+# Preserve recorded file bytes and checksum identities across platforms.
+* -text
