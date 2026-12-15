@@ -1,0 +1,47 @@
+[
+  {
+    "figure": "fig01_method",
+    "source_tables": [
+      "data/calibration_full_precision.json"
+    ]
+  },
+  {
+    "figure": "fig02_allocation",
+    "source_tables": [
+      "data/online_allocation.csv"
+    ]
+  },
+  {
+    "figure": "fig03_local_global",
+    "source_tables": [
+      "data/local_global_per_seed.csv",
+      "data/local_global_means.csv"
+    ]
+  },
+  {
+    "figure": "fig04_effects",
+    "source_tables": [
+      "data/paired_effects.csv"
+    ]
+  },
+  {
+    "figure": "fig05_secondary_metrics",
+    "source_tables": [
+      "data/secondary_metric_differences.csv"
+    ]
+  },
+  {
+    "figure": "fig06_adaptive",
+    "source_tables": [
+      "data/adaptive_per_seed.csv"
+    ]
+  },
+  {
+    "figure": "fig07_sampling_dose",
+    "source_tables": [
+      "data/sampler_hardness.csv",
+      "data/sampler_diversity.csv",
+      "data/dose_validation.csv"
+    ]
+  }
+]

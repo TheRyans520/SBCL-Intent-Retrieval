@@ -1,0 +1,172 @@
+{
+  "comparisons": [
+    {
+      "id": "C1",
+      "left": "lexical",
+      "right": "random",
+      "population": "duplicate_excluded",
+      "endpoint": "Acc@1",
+      "queries": 4498,
+      "mean_difference_pp": 0.542463317029791,
+      "paired_seed_sample_sd_pp": 0.4092156643786052,
+      "per_seed_differences_pp": {
+        "13": 0.11116051578479325,
+        "29": 1.0004446420631392,
+        "43": 0.6891951978657181,
+        "71": 0.11116051578479325,
+        "101": 0.8003557136505114
+      },
+      "scope": "primary",
+      "ci95_unadjusted_pp": [
+        0.16896398399288573,
+        0.9115162294353045
+      ],
+      "randomization_p": 0.004399560043995601,
+      "holm_adjusted_p_three_primary": 0.008799120087991202
+    },
+    {
+      "id": "C2",
+      "left": "sbcl",
+      "right": "vanilla",
+      "population": "duplicate_excluded",
+      "endpoint": "Acc@1",
+      "queries": 4498,
+      "mean_difference_pp": -0.035571365051133834,
+      "paired_seed_sample_sd_pp": 0.29686310151712747,
+      "per_seed_differences_pp": {
+        "13": -0.33348154735437974,
+        "29": 0.044464206313917294,
+        "43": 0.35571365051133835,
+        "71": -0.33348154735437974,
+        "101": 0.08892841262783459
+      },
+      "scope": "primary",
+      "ci95_unadjusted_pp": [
+        -0.33803912850155615,
+        0.2667852378835038
+      ],
+      "randomization_p": 0.8444155584441556,
+      "holm_adjusted_p_three_primary": 0.8444155584441556
+    },
+    {
+      "id": "C3",
+      "left": "sbcl",
+      "right": "uniform",
+      "population": "duplicate_excluded",
+      "endpoint": "Acc@1",
+      "queries": 4498,
+      "mean_difference_pp": 0.5913739439751,
+      "paired_seed_sample_sd_pp": 0.08407145576340168,
+      "per_seed_differences_pp": {
+        "13": 0.5113383726100489,
+        "29": 0.48910626945309027,
+        "43": 0.6447309915518008,
+        "71": 0.6669630947087595,
+        "101": 0.6447309915518008
+      },
+      "scope": "primary",
+      "ci95_unadjusted_pp": [
+        0.2979101823032459,
+        0.8848377056469542
+      ],
+      "randomization_p": 0.00019998000199980003,
+      "holm_adjusted_p_three_primary": 0.0005999400059994001
+    },
+    {
+      "id": "D1",
+      "left": "sbcl",
+      "right": "random",
+      "population": "duplicate_excluded",
+      "endpoint": "Acc@1",
+      "queries": 4498,
+      "mean_difference_pp": 0.5780346820809249,
+      "paired_seed_sample_sd_pp": 0.444642063139173,
+      "per_seed_differences_pp": {
+        "13": 0.08892841262783459,
+        "29": 1.1560693641618498,
+        "43": 0.6669630947087595,
+        "71": 0.17785682525566918,
+        "101": 0.8003557136505114
+      },
+      "scope": "descriptive"
+    },
+    {
+      "id": "C1",
+      "left": "lexical",
+      "right": "random",
+      "population": "complete",
+      "endpoint": "Acc@1",
+      "queries": 4500,
+      "mean_difference_pp": 0.5422222222222223,
+      "paired_seed_sample_sd_pp": 0.4090337907499925,
+      "per_seed_differences_pp": {
+        "13": 0.1111111111111111,
+        "29": 1.0,
+        "43": 0.6888888888888889,
+        "71": 0.1111111111111111,
+        "101": 0.8
+      },
+      "scope": "descriptive"
+    },
+    {
+      "id": "C2",
+      "left": "sbcl",
+      "right": "vanilla",
+      "population": "complete",
+      "endpoint": "Acc@1",
+      "queries": 4500,
+      "mean_difference_pp": -0.03555555555555554,
+      "paired_seed_sample_sd_pp": 0.2967311623608976,
+      "per_seed_differences_pp": {
+        "13": -0.3333333333333333,
+        "29": 0.044444444444444446,
+        "43": 0.35555555555555557,
+        "71": -0.3333333333333333,
+        "101": 0.08888888888888889
+      },
+      "scope": "descriptive"
+    },
+    {
+      "id": "C3",
+      "left": "sbcl",
+      "right": "uniform",
+      "population": "complete",
+      "endpoint": "Acc@1",
+      "queries": 4500,
+      "mean_difference_pp": 0.591111111111111,
+      "paired_seed_sample_sd_pp": 0.08403409067195129,
+      "per_seed_differences_pp": {
+        "13": 0.5111111111111111,
+        "29": 0.4888888888888889,
+        "43": 0.6444444444444445,
+        "71": 0.6666666666666666,
+        "101": 0.6444444444444445
+      },
+      "scope": "descriptive"
+    },
+    {
+      "id": "D1",
+      "left": "sbcl",
+      "right": "random",
+      "population": "complete",
+      "endpoint": "Acc@1",
+      "queries": 4500,
+      "mean_difference_pp": 0.5777777777777777,
+      "paired_seed_sample_sd_pp": 0.4444444444444444,
+      "per_seed_differences_pp": {
+        "13": 0.08888888888888889,
+        "29": 1.1555555555555554,
+        "43": 0.6666666666666666,
+        "71": 0.17777777777777778,
+        "101": 0.8
+      },
+      "scope": "descriptive"
+    }
+  ],
+  "draws_each": 10000,
+  "statistical_seed": 7607,
+  "family": "Three prespecified main-test Acc1 contrasts only",
+  "scope": "Unadjusted percentile queryCIs conditional on five fitted pairs, not training-seed-populationCI;1000sign then1000bootstrap interleaved10times; reset percontrast; all5model outcomes stay together perquery",
+  "source_sha256": "d964bb1697e277d1300e7f7bc5285ae71d802827b2d365a7e1f9b22d4bedfb31",
+  "reused_statistics_sha256": "46a7fdf3ac5fcd94482d4ef5d080778121f9d00ab6c687e319427083dbee70b6"
+}

@@ -1,0 +1,75 @@
+{
+  "contrasts": [
+    {
+      "id": "C1",
+      "left": "lexical",
+      "right": "random",
+      "mean_difference_pp": 0.7781236104935527,
+      "paired_seed_differences_pp": [
+        0.9559804357492219,
+        1.1116051578479325,
+        0.5558025789239662,
+        0.6447309915518008,
+        0.6224988883948421
+      ],
+      "paired_seed_sd_pp": 0.2420135733334509,
+      "mean_diff_pp": 0.7781236104935527,
+      "randomization_p": 9.999000099990002e-05,
+      "bootstrap_ci95_pp": [
+        0.48910626945309027,
+        1.084926634059582
+      ],
+      "queries": 4498,
+      "holm3_adjusted_p": 0.00029997000299970003
+    },
+    {
+      "id": "C2",
+      "left": "sbcl",
+      "right": "vanilla",
+      "mean_difference_pp": -0.23566029346376166,
+      "paired_seed_differences_pp": [
+        -0.08892841262783459,
+        -0.4001778568252557,
+        -0.022232103156958647,
+        -0.5335704757670076,
+        -0.1333926189417519
+      ],
+      "paired_seed_sd_pp": 0.21986189977903275,
+      "mean_diff_pp": -0.23566029346376166,
+      "randomization_p": 0.0655934406559344,
+      "bootstrap_ci95_pp": [
+        -0.48465984882169855,
+        0.004446420631391729
+      ],
+      "queries": 4498,
+      "holm3_adjusted_p": 0.0655934406559344
+    },
+    {
+      "id": "C3",
+      "left": "sbcl",
+      "right": "uniform",
+      "mean_difference_pp": 0.2934637616718542,
+      "paired_seed_differences_pp": [
+        0.31124944419742107,
+        -0.044464206313917294,
+        0.24455313472654513,
+        0.1333926189417519,
+        0.82258781680747
+      ],
+      "paired_seed_sd_pp": 0.3249995876674903,
+      "mean_diff_pp": 0.2934637616718542,
+      "randomization_p": 0.010198980101989802,
+      "bootstrap_ci95_pp": [
+        0.0755891507336594,
+        0.5113383726100489
+      ],
+      "queries": 4498,
+      "holm3_adjusted_p": 0.020397960203979604
+    }
+  ],
+  "queries": 4498,
+  "draws_each": 10000,
+  "query_conditional": true,
+  "postpresentation_extension": true,
+  "utc": "2026-12-14T06:24:45.084089+00:00"
+}

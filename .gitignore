@@ -1,0 +1,17 @@
+# Acquired assets and newly produced training outputs
+.venv/
+.env
+.env.*
+__pycache__/
+*.pyc
+.pytest_cache/
+outputs/
+artifacts/
+datasets/
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.npy
+*.log
+.DS_Store

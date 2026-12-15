@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+type: software
+title: "SBCL Intent Retrieval: Calibrated Source Reweighting"
+message: "Please cite this research software and the accompanying report."
+authors:
+  - family-names: Pan
+    given-names: Yuxuan
+  - family-names: Sun
+    given-names: Chenrui
+  - family-names: Li
+    given-names: Jiaying
+  - family-names: Tang
+    given-names: Zekun
+  - family-names: Zhang
+    given-names: Ziwei
+version: 1.0.0
+keywords:
+  - sentence embeddings
+  - contrastive learning
+  - intent retrieval
+  - negative sampling

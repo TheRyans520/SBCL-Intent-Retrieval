@@ -1,0 +1,98 @@
+{
+  "comparisons": [
+    {
+      "id": "C1",
+      "left": "adaptive30",
+      "right": "fixed",
+      "endpoint": "validationAcc1",
+      "mean_difference_pp": -0.6779661016949152,
+      "paired_seed_sample_sd_pp": 0.4480998016798451,
+      "per_seed_differences_pp": {
+        "13": -0.8973080757726819,
+        "29": -0.6979062811565304,
+        "43": 0.09970089730807577,
+        "71": -0.9970089730807578,
+        "101": -0.8973080757726819
+      },
+      "queries": 1003,
+      "ci95_unadjusted_pp": [
+        -1.2562313060817547,
+        -0.09970089730807577
+      ],
+      "randomization_p": 0.027297270272972702,
+      "holm_adjusted_p_four_primary": 0.08189181081891811
+    },
+    {
+      "id": "C2",
+      "left": "adaptive50",
+      "right": "fixed",
+      "endpoint": "validationAcc1",
+      "mean_difference_pp": -1.0967098703888336,
+      "paired_seed_sample_sd_pp": 0.4170787769362291,
+      "per_seed_differences_pp": {
+        "13": -1.296111665004985,
+        "29": -0.8973080757726819,
+        "43": -0.4985044865403789,
+        "71": -1.1964107676969093,
+        "101": -1.5952143569292123
+      },
+      "queries": 1003,
+      "ci95_unadjusted_pp": [
+        -1.674975074775673,
+        -0.5383848454636092
+      ],
+      "randomization_p": 0.00039996000399960006,
+      "holm_adjusted_p_four_primary": 0.0015998400159984002
+    },
+    {
+      "id": "C3",
+      "left": "adaptive30",
+      "right": "dynamic_uniform",
+      "endpoint": "validationAcc1",
+      "mean_difference_pp": 0.15952143569292124,
+      "paired_seed_sample_sd_pp": 0.37702234100077847,
+      "per_seed_differences_pp": {
+        "13": 0.0,
+        "29": -0.09970089730807577,
+        "43": 0.6979062811565304,
+        "71": -0.19940179461615154,
+        "101": 0.3988035892323031
+      },
+      "queries": 1003,
+      "ci95_unadjusted_pp": [
+        -0.4386839481555334,
+        0.7577268195413759
+      ],
+      "randomization_p": 0.6508349165083491,
+      "holm_adjusted_p_four_primary": 0.7329267073292671
+    },
+    {
+      "id": "C4",
+      "left": "adaptive50",
+      "right": "dynamic_uniform",
+      "endpoint": "validationAcc1",
+      "mean_difference_pp": -0.259222333000997,
+      "paired_seed_sample_sd_pp": 0.20674418099030628,
+      "per_seed_differences_pp": {
+        "13": -0.3988035892323031,
+        "29": -0.29910269192422734,
+        "43": 0.09970089730807577,
+        "71": -0.3988035892323031,
+        "101": -0.29910269192422734
+      },
+      "queries": 1003,
+      "ci95_unadjusted_pp": [
+        -0.7776669990029911,
+        0.23928215353938184
+      ],
+      "randomization_p": 0.36646335366463356,
+      "holm_adjusted_p_four_primary": 0.7329267073292671
+    }
+  ],
+  "primary_population": "already-exploredBanking77validation1003",
+  "draws_each": 10000,
+  "seed": 7607,
+  "resampling": "1000sign then1000bootstrap\u00d710;5fittedpairs retainedperquery;restartpercontrast",
+  "scope": "FourAcc1Holmfamily only;unadjustedqueryCI conditionalonfits,notseed-populationCI or independentgeneralization;otheroutcomesdescriptive",
+  "source_sha256": "74a99370d11be65a99afa4166215ffdba4b8723690c180a2e40eedf98fb26d67"
+}

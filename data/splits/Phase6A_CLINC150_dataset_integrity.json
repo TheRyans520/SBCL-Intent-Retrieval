@@ -1,0 +1,165 @@
+{
+  "dataset": "official CLINC150 full in-scope only",
+  "repository": "https://github.com/clinc/oos-eval",
+  "revision": "828f8093932c8fe6ca7936c3d2e52903b1c523de",
+  "upstream_file": "https://github.com/clinc/oos-eval/blob/828f8093932c8fe6ca7936c3d2e52903b1c523de/data/data_full.json",
+  "license": "Creative Commons Attribution3.0 Unported (upstream LICENSE retained)",
+  "citation": "Larson et al.2019, An Evaluation Dataset for Intent Classification and Out-of-Scope Prediction, EMNLP-IJCNLP, https://aclanthology.org/D19-1131/",
+  "sha256": {
+    "data_full.json": "36923c3705a59e08fe9c3883d8bc2dd966ef93e22cb78ac41171782a698d56e0",
+    "LICENSE": "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76",
+    "README.upstream.md": "8a8df26c4de3d25b6c4cff385ca23602c30e4e56828b015206cbc202f6db363a",
+    "revision.json": "305f9ffafa3a946167b7f6a6c2a801462f03903e72642b02f22199295a94c35c",
+    "test.csv": "0d1bba5e65a739068cfc7195f5324e16a69a2980b111541e984c3ae82a20720e",
+    "train.csv": "68b5eef8811dd517aabd10a2cfdb11865760f629e9c370435f62996925990555",
+    "val.csv": "e14f96d66534a27b0751af567a994f1502b651872f2aed359409f24f6b9f732f"
+  },
+  "integrity": {
+    "train": {
+      "rows": 15000,
+      "intents": 150,
+      "per_intent": 100,
+      "normalized_duplicate_groups": 0,
+      "ambiguous_normalized_groups": 0
+    },
+    "val": {
+      "rows": 3000,
+      "intents": 150,
+      "per_intent": 20,
+      "normalized_duplicate_groups": 0,
+      "ambiguous_normalized_groups": 0
+    },
+    "test": {
+      "rows": 4500,
+      "intents": 150,
+      "per_intent": 30,
+      "normalized_duplicate_groups": 0,
+      "ambiguous_normalized_groups": 0
+    },
+    "train_val": {
+      "shared_normalized_texts": 3,
+      "queries_in_latter_split": 3,
+      "label_conflicts": 2
+    },
+    "train_test": {
+      "shared_normalized_texts": 2,
+      "queries_in_latter_split": 2,
+      "label_conflicts": 2
+    },
+    "val_test": {
+      "shared_normalized_texts": 0,
+      "queries_in_latter_split": 0,
+      "label_conflicts": 0
+    }
+  },
+  "cross_split_details": [
+    {
+      "splits": [
+        "train",
+        "val"
+      ],
+      "normalized_text": "hey what's up",
+      "train": [
+        {
+          "row": 11896,
+          "label": "greeting"
+        }
+      ],
+      "val": [
+        {
+          "row": 2369,
+          "label": "greeting"
+        }
+      ],
+      "label_conflict": false
+    },
+    {
+      "splits": [
+        "train",
+        "val"
+      ],
+      "normalized_text": "turn up your volume",
+      "train": [
+        {
+          "row": 11130,
+          "label": "whisper_mode"
+        }
+      ],
+      "val": [
+        {
+          "row": 1794,
+          "label": "change_volume"
+        }
+      ],
+      "label_conflict": true
+    },
+    {
+      "splits": [
+        "train",
+        "val"
+      ],
+      "normalized_text": "what is on my to do list",
+      "train": [
+        {
+          "row": 7424,
+          "label": "todo_list"
+        }
+      ],
+      "val": [
+        {
+          "row": 1011,
+          "label": "reminder"
+        }
+      ],
+      "label_conflict": true
+    },
+    {
+      "splits": [
+        "train",
+        "test"
+      ],
+      "normalized_text": "what's your designation",
+      "train": [
+        {
+          "row": 12066,
+          "label": "what_is_your_name"
+        }
+      ],
+      "test": [
+        {
+          "row": 938,
+          "label": "user_name"
+        }
+      ],
+      "label_conflict": true
+    },
+    {
+      "splits": [
+        "train",
+        "test"
+      ],
+      "normalized_text": "where did you grow up",
+      "train": [
+        {
+          "row": 14018,
+          "label": "how_old_are_you"
+        }
+      ],
+      "test": [
+        {
+          "row": 599,
+          "label": "where_are_you_from"
+        }
+      ],
+      "label_conflict": true
+    }
+  ],
+  "excluded_oos": {
+    "oos_val": 100,
+    "oos_test": 1000,
+    "oos_train": 100
+  },
+  "rules": "Retain all15000 official training examples (no normalized within-train duplicates); exclude OOS. Positives must differ in normalized text; negatives must differ in intent and normalized text. Primary validation/test exclude the entire query if normalized text occurs in the training index; complete populations secondary. Keep official labels including cross-split conflicts, report them, do not relabel. Validation/test duplicates do not enter mining, calibration or training. No outcome-dependent exclusions.",
+  "human_semantic_ambiguity": "not annotated; exact normalized label conflicts inspected, semantic ambiguity not inferred",
+  "utc": "2026-11-26T10:08:37.968797+00:00"
+}

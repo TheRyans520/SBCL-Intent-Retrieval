@@ -1,0 +1,444 @@
+[
+  {
+    "id": "R01",
+    "type": "paper-conference",
+    "title": "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+    "author": [
+      {
+        "family": "Reimers",
+        "given": "Nils"
+      },
+      {
+        "family": "Gurevych",
+        "given": "Iryna"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "EMNLP-IJCNLP",
+    "URL": "https://aclanthology.org/D19-1410/",
+    "DOI": "10.18653/v1/D19-1410"
+  },
+  {
+    "id": "R02",
+    "type": "paper-conference",
+    "title": "SimCSE: Simple Contrastive Learning of Sentence Embeddings",
+    "author": [
+      {
+        "family": "Gao",
+        "given": "Tianyu"
+      },
+      {
+        "family": "Yao",
+        "given": "Xingcheng"
+      },
+      {
+        "family": "Chen",
+        "given": "Danqi"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "EMNLP",
+    "URL": "https://aclanthology.org/2021.emnlp-main.552/",
+    "DOI": "10.18653/v1/2021.emnlp-main.552"
+  },
+  {
+    "id": "R03",
+    "type": "paper-conference",
+    "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+    "author": [
+      {
+        "family": "Karpukhin",
+        "given": "Vladimir"
+      },
+      {
+        "family": "Oguz",
+        "given": "Barlas"
+      },
+      {
+        "family": "Min",
+        "given": "Sewon"
+      },
+      {
+        "family": "Lewis",
+        "given": "Patrick"
+      },
+      {
+        "family": "Wu",
+        "given": "Ledell"
+      },
+      {
+        "family": "Edunov",
+        "given": "Sergey"
+      },
+      {
+        "family": "Chen",
+        "given": "Danqi"
+      },
+      {
+        "family": "Yih",
+        "given": "Wen-tau"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "EMNLP",
+    "URL": "https://aclanthology.org/2020.emnlp-main.550/",
+    "DOI": "10.18653/v1/2020.emnlp-main.550"
+  },
+  {
+    "id": "R04",
+    "type": "paper-conference",
+    "title": "Contrastive Learning with Hard Negative Samples",
+    "author": [
+      {
+        "family": "Robinson",
+        "given": "Joshua"
+      },
+      {
+        "family": "Chuang",
+        "given": "Ching-Yao"
+      },
+      {
+        "family": "Sra",
+        "given": "Suvrit"
+      },
+      {
+        "family": "Jegelka",
+        "given": "Stefanie"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "ICLR",
+    "URL": "https://arxiv.org/abs/2010.04592"
+  },
+  {
+    "id": "R05",
+    "type": "paper-conference",
+    "title": "Debiased Contrastive Learning",
+    "author": [
+      {
+        "family": "Chuang",
+        "given": "Ching-Yao"
+      },
+      {
+        "family": "Robinson",
+        "given": "Joshua W."
+      },
+      {
+        "family": "Lin",
+        "given": "Yen-Chen"
+      },
+      {
+        "family": "Torralba",
+        "given": "Antonio"
+      },
+      {
+        "family": "Jegelka",
+        "given": "Stefanie"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "Advances in Neural Information Processing Systems 33 (NeurIPS 2020)",
+    "URL": "https://proceedings.neurips.cc/paper/2020/hash/63c3ddcc7b23daa1e42dc41f9a44a873-Abstract.html"
+  },
+  {
+    "id": "R06",
+    "type": "paper-conference",
+    "title": "Multi-Similarity Loss with General Pair Weighting for Deep Metric Learning",
+    "author": [
+      {
+        "family": "Wang",
+        "given": "Xun"
+      },
+      {
+        "family": "Han",
+        "given": "Xintong"
+      },
+      {
+        "family": "Huang",
+        "given": "Weilin"
+      },
+      {
+        "family": "Dong",
+        "given": "Dengke"
+      },
+      {
+        "family": "Scott",
+        "given": "Matthew R."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "CVPR",
+    "URL": "https://arxiv.org/abs/1904.06627"
+  },
+  {
+    "id": "R07",
+    "type": "paper-conference",
+    "title": "Understanding the Behaviour of Contrastive Loss",
+    "author": [
+      {
+        "family": "Wang",
+        "given": "Feng"
+      },
+      {
+        "family": "Liu",
+        "given": "Huaping"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "CVPR",
+    "URL": "https://arxiv.org/abs/2012.09740"
+  },
+  {
+    "id": "R08",
+    "type": "paper-conference",
+    "title": "Efficient Intent Detection with Dual Sentence Encoders",
+    "author": [
+      {
+        "family": "Casanueva",
+        "given": "Iñigo"
+      },
+      {
+        "family": "Temčinas",
+        "given": "Tadas"
+      },
+      {
+        "family": "Gerz",
+        "given": "Daniela"
+      },
+      {
+        "family": "Henderson",
+        "given": "Matthew"
+      },
+      {
+        "family": "Vulić",
+        "given": "Ivan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "2nd Workshop on Natural Language Processing for Conversational AI",
+    "URL": "https://aclanthology.org/2020.nlp4convai-1.5/",
+    "DOI": "10.18653/v1/2020.nlp4convai-1.5"
+  },
+  {
+    "id": "R09",
+    "type": "paper-conference",
+    "title": "An Evaluation Dataset for Intent Classification and Out-of-Scope Prediction",
+    "author": [
+      {
+        "family": "Larson",
+        "given": "Stefan"
+      },
+      {
+        "family": "Mahendran",
+        "given": "Anish"
+      },
+      {
+        "family": "Peper",
+        "given": "Joseph J."
+      },
+      {
+        "family": "Clarke",
+        "given": "Christopher"
+      },
+      {
+        "family": "Lee",
+        "given": "Andrew"
+      },
+      {
+        "family": "Hill",
+        "given": "Parker"
+      },
+      {
+        "family": "Kummerfeld",
+        "given": "Jonathan K."
+      },
+      {
+        "family": "Leach",
+        "given": "Kevin"
+      },
+      {
+        "family": "Laurenzano",
+        "given": "Michael A."
+      },
+      {
+        "family": "Tang",
+        "given": "Lingjia"
+      },
+      {
+        "family": "Mars",
+        "given": "Jason"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "EMNLP-IJCNLP",
+    "URL": "https://aclanthology.org/D19-1131/",
+    "DOI": "10.18653/v1/D19-1131"
+  },
+  {
+    "id": "SW",
+    "type": "article",
+    "title": "Scientific Agent Skills: A Library of Procedural Knowledge for Research Agents",
+    "author": [
+      {
+        "given": "Timothy",
+        "family": "Kassis"
+      },
+      {
+        "given": "Vinayak",
+        "family": "Agarwal"
+      },
+      {
+        "given": "Yuhuan",
+        "family": "He"
+      },
+      {
+        "given": "Darshil",
+        "family": "Patel"
+      },
+      {
+        "given": "Aubrey M.",
+        "family": "Brueckner"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv",
+    "DOI": "10.48550/arXiv.2609.00065",
+    "URL": "https://arxiv.org/abs/2609.00065"
+  },
+  {
+    "id": "MINILM",
+    "type": "paper-conference",
+    "title": "MiniLM: Deep Self-Attention Distillation for Task-Agnostic Compression of Pre-Trained Transformers",
+    "author": [
+      {
+        "given": "Wenhui",
+        "family": "Wang"
+      },
+      {
+        "given": "Furu",
+        "family": "Wei"
+      },
+      {
+        "given": "Li",
+        "family": "Dong"
+      },
+      {
+        "given": "Hangbo",
+        "family": "Bao"
+      },
+      {
+        "given": "Nan",
+        "family": "Yang"
+      },
+      {
+        "given": "Ming",
+        "family": "Zhou"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "URL": "https://proceedings.neurips.cc/paper/2020/hash/3f5ee243547dee91fbd053c1c4a845aa-Abstract.html",
+    "container-title": "Advances in Neural Information Processing Systems 33 (NeurIPS 2020)"
+  },
+  {
+    "id": "MPNET",
+    "type": "paper-conference",
+    "title": "MPNet: Masked and Permuted Pre-training for Language Understanding",
+    "author": [
+      {
+        "given": "Kaitao",
+        "family": "Song"
+      },
+      {
+        "given": "Xu",
+        "family": "Tan"
+      },
+      {
+        "given": "Tao",
+        "family": "Qin"
+      },
+      {
+        "given": "Jianfeng",
+        "family": "Lu"
+      },
+      {
+        "given": "Tie-Yan",
+        "family": "Liu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "URL": "https://proceedings.neurips.cc/paper/2020/hash/c3a690be93aa602ee2dc0ccab5b7b67e-Abstract.html",
+    "container-title": "Advances in Neural Information Processing Systems 33 (NeurIPS 2020)"
+  }
+]

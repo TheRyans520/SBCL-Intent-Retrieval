@@ -1,0 +1,11 @@
+# Project environment; CUDA torch installed from the cu128 index separately.
+torch==2.11.0+cu128
+numpy==2.3.5
+scipy==1.16.3
+scikit-learn==1.7.2
+pandas==2.3.3
+matplotlib==3.10.9
+seaborn==0.13.2
+transformers==4.57.6
+sentence-transformers==5.2.0
+pytest==8.4.2

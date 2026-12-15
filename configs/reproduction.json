@@ -1,0 +1,20 @@
+{
+  "seeds": [
+    13,
+    29,
+    43,
+    71,
+    101
+  ],
+  "settings": [
+    "Banking77 + MiniLM",
+    "CLINC150 + MiniLM",
+    "Banking77 + MPNet",
+    "CLINC150 + MPNet"
+  ],
+  "training_registry": "protocols/training_configurations.json",
+  "tuple_index": "configs/tuple_index.json",
+  "historical_source_root": "reproduction",
+  "new_runs_root": "outputs",
+  "training_requires_explicit_allow_flag": true
+}

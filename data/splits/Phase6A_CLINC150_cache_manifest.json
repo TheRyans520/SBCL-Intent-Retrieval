@@ -1,0 +1,40 @@
+{
+  "dataset": "CLINC150",
+  "mining_train_only": true,
+  "mining_seconds": 44.18329509999603,
+  "train_sha256": "68b5eef8811dd517aabd10a2cfdb11865760f629e9c370435f62996925990555",
+  "files": {
+    "ambiguous_copies.json": "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f",
+    "anchor_order_101.json": "6ee7a65e9afee04115a21dbc2134d53c27f5382fbebfbbc85b33cb025131a7d2",
+    "anchor_order_13.json": "8c39d2a48ca4b5f6896cc02d9a35bbaddbfc8abc8deb0d92bcdae574a4b93d65",
+    "anchor_order_29.json": "d531eea73340a6b24526e5d0626b5c699b630098284482a409ad866cdb214961",
+    "anchor_order_43.json": "b62571ad8649f5ece59e54eab4b44862a1ab16c4dde16ae0af22c1a2e7b2c5bc",
+    "anchor_order_71.json": "aec3b063ef526ef8e6344a5e36839b9151fcc9bc481dfd4f37a0c9912a830a4b",
+    "intent_rows.json": "0aadde2d019c5db5998dd3443dae26a9e6aec8266fc2a755b51005fd3e11f082",
+    "lexical_pool.json": "3c9eab5ad92cb6dedf6b4d2940214c2b0c2084d000ac4ad64de409d168130a05",
+    "other_rows.json": "d50742769d1327d6806d6ef16dca89b399018cbd7aa6ecb859cfbf5a7b4b8f1d",
+    "positives_101.json": "dd85ad15ea0742aaebcf66b4bbe7a29183619acbd0b07db2096a853dddf0e06c",
+    "positives_13.json": "ba7b92badaa7370244e7419afffcec9b9f726e17cba100c7529956332577f67e",
+    "positives_29.json": "0494e037a40139b430772e7c5166c54d763f0a5b2e5022da91c6bafd734b6291",
+    "positives_43.json": "0d02e9ef232c539174200f593e3150621fe9ba8b83510285d25ea82717397ba7",
+    "positives_71.json": "48fb305ae4418707a965fc0692f122024437163bb1657cb84b32a8a64f0d6a3f",
+    "split.json": "316633b722dfbe82ff41c254d14dc60a0972f24461b21b75b8e0239a5d6e8c3a"
+  },
+  "tuples": {
+    "lexical_s101.npz": "a083e4df9e64a778802f71464a84b09b0d26fc43d60d0042a71742f148429280",
+    "lexical_s13.npz": "da68a852604be0ea461f0f262caa29de8401ffb3e8b8b8dc2240192b27b1561f",
+    "lexical_s29.npz": "3f5e9d18edbfac2e5f0cec8838ba0e2396831aa44d343095672717f42eed8ef4",
+    "lexical_s43.npz": "3ddf30a1ba061dc13d43baf359be50bf09c6a36748f8de05c5410ecb6fbd3ed5",
+    "lexical_s71.npz": "5001da7ec4ba5620691060ccf48798bf7d6acc8c24483ca49860a201cac9e45e",
+    "mixed_s101.npz": "aa75efb574fea2e6f423458f101ac78db173f401b52bc473cc701ee19b64d6a6",
+    "mixed_s13.npz": "c787fc2d4826ec428dfb8b2ed51fb0d25d2f767c1bf4535168cb2e18a3099ab5",
+    "mixed_s29.npz": "80b2ab783ce6bb6e3c66e5ee2c164630aea2f3c72f74f9257b68c696ed5825dd",
+    "mixed_s43.npz": "50a611fbe14fb6ba451a74c6808c38322b0b97b8bca3e4fbc775fc7ea40eec8b",
+    "mixed_s71.npz": "c8b84812da52425386ec7b78e8835e633142a6852b504fada5e77812b7ebbca5",
+    "random_s101.npz": "6242ee08666f170b0919784e295f75298ff2b21a76b41baca76f5f3e0020fab7",
+    "random_s13.npz": "42947d15865361b3f07a24f85a871c15585a7cd949324f509c8f7ff3cb86f850",
+    "random_s29.npz": "d1fa1f4ab17fc30808e500ce1feaf36e3a21da9915c251bde00b04d9fa355198",
+    "random_s43.npz": "3de28eeae9afdf4ff627596ecfa78011c5c7a2e3a650267feeb1eb05442dccd7",
+    "random_s71.npz": "a2c738159a1e130d70da8571d0570f287393895f0e1255d777a93bd5bf00a5d9"
+  }
+}

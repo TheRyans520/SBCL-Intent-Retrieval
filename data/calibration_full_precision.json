@@ -1,0 +1,726 @@
+{
+  "Banking77 + MiniLM": {
+    "weights": {
+      "vanilla": [
+        1.0,
+        1.0
+      ],
+      "sbcl": [
+        0.012931499001598757,
+        1.9870685009984013
+      ],
+      "uniform": [
+        0.04715650475872829,
+        0.04715650475872829
+      ]
+    },
+    "diagnostics": {
+      "vanilla": {
+        "hard_fraction_pooled": 0.925772693092565,
+        "hard_fraction_per_tuple_mean": 0.8833163053926915,
+        "negative_mass_mean": 0.45772622546662733,
+        "positive_probability_mean": 0.5422737745333727,
+        "hard_probability_mass_mean": 0.42375044044933424,
+        "random_probability_mass_mean": 0.03397578501729321
+      },
+      "sbcl": {
+        "hard_fraction_pooled": 0.5,
+        "hard_fraction_per_tuple_mean": 0.49806366892915005,
+        "negative_mass_mean": 0.21591793515321447,
+        "positive_probability_mean": 0.7840820648467856,
+        "hard_probability_mass_mean": 0.10795896757660724,
+        "random_probability_mass_mean": 0.1079589675766072
+      },
+      "uniform": {
+        "hard_fraction_pooled": 0.9422490135232627,
+        "hard_fraction_per_tuple_mean": 0.8833163053926915,
+        "negative_mass_mean": 0.21591793515321447,
+        "positive_probability_mean": 0.7840820648467857,
+        "hard_probability_mass_mean": 0.20344846140009612,
+        "random_probability_mass_mean": 0.012469473753118292
+      }
+    },
+    "hard_fraction_residual": 0.0,
+    "uniform_negative_mass_residual": 0.0,
+    "sbcl_root": {
+      "converged": true,
+      "iterations": 14,
+      "bracket": [
+        1e-12,
+        1.999999999999
+      ]
+    },
+    "uniform_logc_root": {
+      "converged": true,
+      "iterations": 11,
+      "bracket": [
+        -40,
+        40
+      ]
+    },
+    "calibration_tuples": 90000,
+    "precision": "FP32 normalized Frozen embeddings; float64 dot/logits/softmax/root solving",
+    "temperature": 0.05,
+    "frozen_index_sha256": "954dd550767d6f0a42fbc048572d4cbfa8b91c0a3392981331517713c9f04760",
+    "frozen_metadata_sha256": "3263e9630783a7707a41bef956df78df7561ebd7bd34b286044654b61aa881da",
+    "tuple_fingerprints": [
+      {
+        "seed": 13,
+        "path": "Phase4_Experiments\\tuples\\h2_s13.npz",
+        "file_sha256": "0662a336028dfd4968ecb2fbd162b6a309c522c1e98ade54c26e6e9dfcb025e9",
+        "content_sha256": "30e88edbc7abaa90ee9821b8e3602ef075267e685ac5afb0f016ca0ebbe9f257"
+      },
+      {
+        "seed": 29,
+        "path": "Phase4_Experiments\\tuples\\h2_s29.npz",
+        "file_sha256": "1d1d236613f3e214826ac76e8f89f83f95d092e9226a79dea0b66be0e382f218",
+        "content_sha256": "0c8b9dff58d7af2d1bff5baf013795801c2fee4e17c27fcb846331281217006c"
+      },
+      {
+        "seed": 43,
+        "path": "Phase4_Experiments\\tuples\\h2_s43.npz",
+        "file_sha256": "5c63b69f35c6cf224314b21c5f62d4e04aad514efdf7f928e85c37d5c8c86d56",
+        "content_sha256": "1283a0d2b7ce864a1b88ef53b620401f65bce2bbd7962d424a41333be92e38d2"
+      },
+      {
+        "seed": 71,
+        "path": "Phase4_Experiments\\tuples\\h2_s71.npz",
+        "file_sha256": "e01139491df18773a6146bfd44c7d632aaab26792fbf1450d19d2d32d7cf4252",
+        "content_sha256": "d9b46f2cb23570bb093c00eb6138736581ce524e3842d9c12c46820e07cc1cba"
+      },
+      {
+        "seed": 101,
+        "path": "Phase4_Experiments\\tuples\\h2_s101.npz",
+        "file_sha256": "1fb4ecc5240d09eca8d2308ef1aa1d78f72a89ebc93791b8209b8c28dee39be0",
+        "content_sha256": "8980e027c43bac59e30d3e7b3da7423c279e92668d24d57bf23afd43d956de07"
+      }
+    ],
+    "train_sha256": "b06e26ac675513959a63135f11b94ea7786ed02da65db93a5650d8838cbc664b",
+    "split_sha256": "65500a387d05577cf036e3db40472be3d32827625edc46450f2cc02ebc099390",
+    "source_sha256": "f1931b38a8d3f03c9837529be9a25a38d9f6c5d62a5cecf25dd57d7c9c06112f",
+    "procedure": "Training/index only; five seeds × two epochs equally pooled; positive included in denominator; no validation/test inputs",
+    "logits_sha256": "95d954afa2e386874b7019c4bef9c87cd2c5a4137c905430613e15f408f1db74",
+    "by_seed_epoch": [
+      {
+        "seed": 13,
+        "epoch": 1,
+        "condition": "vanilla",
+        "hard_fraction_pooled": 0.9282275793382377,
+        "hard_fraction_per_tuple_mean": 0.886538014146715,
+        "negative_mass_mean": 0.45685049279095236,
+        "positive_probability_mean": 0.5431495072090476,
+        "hard_probability_mass_mean": 0.4240612270428267,
+        "random_probability_mass_mean": 0.03278926574812567
+      },
+      {
+        "seed": 13,
+        "epoch": 1,
+        "condition": "sbcl",
+        "hard_fraction_pooled": 0.5063024206149797,
+        "hard_fraction_per_tuple_mean": 0.504608372947423,
+        "negative_mass_mean": 0.21712123185221718,
+        "positive_probability_mean": 0.7828787681477828,
+        "hard_probability_mass_mean": 0.10992900525368379,
+        "random_probability_mass_mean": 0.1071922265985334
+      },
+      {
+        "seed": 13,
+        "epoch": 1,
+        "condition": "uniform",
+        "hard_fraction_pooled": 0.9457761317386306,
+        "hard_fraction_per_tuple_mean": 0.886538014146715,
+        "negative_mass_mean": 0.21782025377052452,
+        "positive_probability_mean": 0.7821797462294754,
+        "hard_probability_mass_mean": 0.20600919702541357,
+        "random_probability_mass_mean": 0.01181105674511098
+      },
+      {
+        "seed": 13,
+        "epoch": 2,
+        "condition": "vanilla",
+        "hard_fraction_pooled": 0.9234316387568768,
+        "hard_fraction_per_tuple_mean": 0.8813714742383758,
+        "negative_mass_mean": 0.4574944030181171,
+        "positive_probability_mean": 0.5425055969818828,
+        "hard_probability_mass_mean": 0.42246480630111893,
+        "random_probability_mass_mean": 0.03502959671699812
+      },
+      {
+        "seed": 13,
+        "epoch": 2,
+        "condition": "sbcl",
+        "hard_fraction_pooled": 0.495735314062376,
+        "hard_fraction_per_tuple_mean": 0.49764490550138857,
+        "negative_mass_mean": 0.2154297737392712,
+        "positive_probability_mean": 0.7845702262607287,
+        "hard_probability_mass_mean": 0.1067961465430242,
+        "random_probability_mass_mean": 0.10863362719624702
+      },
+      {
+        "seed": 13,
+        "epoch": 2,
+        "condition": "uniform",
+        "hard_fraction_pooled": 0.9395854404024632,
+        "hard_fraction_per_tuple_mean": 0.8813714742383758,
+        "negative_mass_mean": 0.21461652781663612,
+        "positive_probability_mean": 0.785383472183364,
+        "hard_probability_mass_mean": 0.20165056480624155,
+        "random_probability_mass_mean": 0.012965963010394578
+      },
+      {
+        "seed": 29,
+        "epoch": 1,
+        "condition": "vanilla",
+        "hard_fraction_pooled": 0.9282893225417962,
+        "hard_fraction_per_tuple_mean": 0.8839335361520704,
+        "negative_mass_mean": 0.4511493905525223,
+        "positive_probability_mean": 0.5488506094474777,
+        "hard_probability_mass_mean": 0.41879716212114515,
+        "random_probability_mass_mean": 0.032352228431377174
+      },
+      {
+        "seed": 29,
+        "epoch": 1,
+        "condition": "sbcl",
+        "hard_fraction_pooled": 0.5025882934481254,
+        "hard_fraction_per_tuple_mean": 0.4942230964591772,
+        "negative_mass_mean": 0.2137630172400206,
+        "positive_probability_mean": 0.7862369827599793,
+        "hard_probability_mass_mean": 0.10743479003698417,
+        "random_probability_mass_mean": 0.10632822720303643
+      },
+      {
+        "seed": 29,
+        "epoch": 1,
+        "condition": "uniform",
+        "hard_fraction_pooled": 0.9466027394534412,
+        "hard_fraction_per_tuple_mean": 0.8839335361520705,
+        "negative_mass_mean": 0.21363525999735117,
+        "positive_probability_mean": 0.7863647400026489,
+        "hard_probability_mass_mean": 0.2022277223573408,
+        "random_probability_mass_mean": 0.011407537640010392
+      },
+      {
+        "seed": 29,
+        "epoch": 2,
+        "condition": "vanilla",
+        "hard_fraction_pooled": 0.9243477941127923,
+        "hard_fraction_per_tuple_mean": 0.8833540365417888,
+        "negative_mass_mean": 0.45892973021979216,
+        "positive_probability_mean": 0.5410702697802078,
+        "hard_probability_mass_mean": 0.4242106837814438,
+        "random_probability_mass_mean": 0.034719046438348417
+      },
+      {
+        "seed": 29,
+        "epoch": 2,
+        "condition": "sbcl",
+        "hard_fraction_pooled": 0.507491328740433,
+        "hard_fraction_per_tuple_mean": 0.5000753633119925,
+        "negative_mass_mean": 0.2169205966571859,
+        "positive_probability_mean": 0.783079403342814,
+        "hard_probability_mass_mean": 0.11008532182872281,
+        "random_probability_mass_mean": 0.1068352748284631
+      },
+      {
+        "seed": 29,
+        "epoch": 2,
+        "condition": "uniform",
+        "hard_fraction_pooled": 0.9418064400874137,
+        "hard_fraction_per_tuple_mean": 0.8833540365417888,
+        "negative_mass_mean": 0.21800962849367275,
+        "positive_probability_mean": 0.7819903715063273,
+        "hard_probability_mass_mean": 0.20532287211640554,
+        "random_probability_mass_mean": 0.012686756377267247
+      },
+      {
+        "seed": 43,
+        "epoch": 1,
+        "condition": "vanilla",
+        "hard_fraction_pooled": 0.9268508344720329,
+        "hard_fraction_per_tuple_mean": 0.8880253811443416,
+        "negative_mass_mean": 0.454808621646181,
+        "positive_probability_mean": 0.545191378353819,
+        "hard_probability_mass_mean": 0.421539750497838,
+        "random_probability_mass_mean": 0.033268871148343045
+      },
+      {
+        "seed": 43,
+        "epoch": 1,
+        "condition": "sbcl",
+        "hard_fraction_pooled": 0.4978941566958982,
+        "hard_fraction_per_tuple_mean": 0.4953199206979785,
+        "negative_mass_mean": 0.21268510959988352,
+        "positive_probability_mean": 0.7873148904001165,
+        "hard_probability_mass_mean": 0.10589467328600868,
+        "random_probability_mass_mean": 0.10679043631387485
+      },
+      {
+        "seed": 43,
+        "epoch": 1,
+        "condition": "uniform",
+        "hard_fraction_pooled": 0.9419168077904689,
+        "hard_fraction_per_tuple_mean": 0.8880253811443416,
+        "negative_mass_mean": 0.21311044263346154,
+        "positive_probability_mean": 0.7868895573665385,
+        "hard_probability_mass_mean": 0.20073230783212395,
+        "random_probability_mass_mean": 0.012378134801337575
+      },
+      {
+        "seed": 43,
+        "epoch": 2,
+        "condition": "vanilla",
+        "hard_fraction_pooled": 0.9229913773867499,
+        "hard_fraction_per_tuple_mean": 0.8827148129460618,
+        "negative_mass_mean": 0.4544073877336842,
+        "positive_probability_mean": 0.5455926122663158,
+        "hard_probability_mass_mean": 0.41941410069902807,
+        "random_probability_mass_mean": 0.03499328703465609
+      },
+      {
+        "seed": 43,
+        "epoch": 2,
+        "condition": "sbcl",
+        "hard_fraction_pooled": 0.48945468914666224,
+        "hard_fraction_per_tuple_mean": 0.4994686411949551,
+        "negative_mass_mean": 0.21084321582964302,
+        "positive_probability_mean": 0.789156784170357,
+        "hard_probability_mass_mean": 0.10319820066258054,
+        "random_probability_mass_mean": 0.10764501516706246
+      },
+      {
+        "seed": 43,
+        "epoch": 2,
+        "condition": "uniform",
+        "hard_fraction_pooled": 0.9386478556205918,
+        "hard_fraction_per_tuple_mean": 0.8827148129460618,
+        "negative_mass_mean": 0.21007903642882295,
+        "positive_probability_mean": 0.7899209635711771,
+        "hard_probability_mass_mean": 0.19719023705475486,
+        "random_probability_mass_mean": 0.012888799374068081
+      },
+      {
+        "seed": 71,
+        "epoch": 1,
+        "condition": "vanilla",
+        "hard_fraction_pooled": 0.9262273414374241,
+        "hard_fraction_per_tuple_mean": 0.8834611101678725,
+        "negative_mass_mean": 0.46435120298592475,
+        "positive_probability_mean": 0.5356487970140752,
+        "hard_probability_mass_mean": 0.43009478023492276,
+        "random_probability_mass_mean": 0.03425642275100197
+      },
+      {
+        "seed": 71,
+        "epoch": 1,
+        "condition": "sbcl",
+        "hard_fraction_pooled": 0.49869273928167335,
+        "hard_fraction_per_tuple_mean": 0.49824399562653193,
+        "negative_mass_mean": 0.22001020344037397,
+        "positive_probability_mean": 0.779989796559626,
+        "hard_probability_mass_mean": 0.10971749102359833,
+        "random_probability_mass_mean": 0.11029271241677566
+      },
+      {
+        "seed": 71,
+        "epoch": 1,
+        "condition": "uniform",
+        "hard_fraction_pooled": 0.9415977688764179,
+        "hard_fraction_per_tuple_mean": 0.8834611101678725,
+        "negative_mass_mean": 0.22057451334437528,
+        "positive_probability_mean": 0.7794254866556248,
+        "hard_probability_mass_mean": 0.2076924696360654,
+        "random_probability_mass_mean": 0.012882043708309832
+      },
+      {
+        "seed": 71,
+        "epoch": 2,
+        "condition": "vanilla",
+        "hard_fraction_pooled": 0.9275019145062621,
+        "hard_fraction_per_tuple_mean": 0.8849400908493636,
+        "negative_mass_mean": 0.4622981613050876,
+        "positive_probability_mean": 0.5377018386949124,
+        "hard_probability_mass_mean": 0.42878242968319347,
+        "random_probability_mass_mean": 0.033515731621894085
+      },
+      {
+        "seed": 71,
+        "epoch": 2,
+        "condition": "sbcl",
+        "hard_fraction_pooled": 0.5059581006474464,
+        "hard_fraction_per_tuple_mean": 0.5029441628455183,
+        "negative_mass_mean": 0.21863790987253906,
+        "positive_probability_mean": 0.7813620901274609,
+        "hard_probability_mass_mean": 0.11062162160863744,
+        "random_probability_mass_mean": 0.10801628826390161
+      },
+      {
+        "seed": 71,
+        "epoch": 2,
+        "condition": "uniform",
+        "hard_fraction_pooled": 0.9456320509328625,
+        "hard_fraction_per_tuple_mean": 0.8849400908493636,
+        "negative_mass_mean": 0.2186071920673929,
+        "positive_probability_mean": 0.7813928079326071,
+        "hard_probability_mass_mean": 0.20672196738336293,
+        "random_probability_mass_mean": 0.011885224684029961
+      },
+      {
+        "seed": 101,
+        "epoch": 1,
+        "condition": "vanilla",
+        "hard_fraction_pooled": 0.9255229242521626,
+        "hard_fraction_per_tuple_mean": 0.8789349614310613,
+        "negative_mass_mean": 0.4587760219000811,
+        "positive_probability_mean": 0.5412239780999188,
+        "hard_probability_mass_mean": 0.42460772536573727,
+        "random_probability_mass_mean": 0.0341682965343439
+      },
+      {
+        "seed": 101,
+        "epoch": 1,
+        "condition": "sbcl",
+        "hard_fraction_pooled": 0.49505338159929246,
+        "hard_fraction_per_tuple_mean": 0.4917205718877465,
+        "negative_mass_mean": 0.2168526440432767,
+        "positive_probability_mean": 0.7831473559567234,
+        "hard_probability_mass_mean": 0.10735363474237179,
+        "random_probability_mass_mean": 0.10949900930090489
+      },
+      {
+        "seed": 101,
+        "epoch": 1,
+        "condition": "uniform",
+        "hard_fraction_pooled": 0.9403828654739665,
+        "hard_fraction_per_tuple_mean": 0.8789349614310613,
+        "negative_mass_mean": 0.2166022790468543,
+        "positive_probability_mean": 0.7833977209531456,
+        "hard_probability_mass_mean": 0.20368907183827256,
+        "random_probability_mass_mean": 0.012913207208581717
+      },
+      {
+        "seed": 101,
+        "epoch": 2,
+        "condition": "vanilla",
+        "hard_fraction_pooled": 0.9243445163051521,
+        "hard_fraction_per_tuple_mean": 0.8798896363092639,
+        "negative_mass_mean": 0.45819684251393117,
+        "positive_probability_mean": 0.5418031574860688,
+        "hard_probability_mass_mean": 0.4235317387660877,
+        "random_probability_mass_mean": 0.03466510374784357
+      },
+      {
+        "seed": 101,
+        "epoch": 2,
+        "condition": "sbcl",
+        "hard_fraction_pooled": 0.500465462736043,
+        "hard_fraction_per_tuple_mean": 0.4963876588187882,
+        "negative_mass_mean": 0.21691564925773305,
+        "positive_probability_mean": 0.7830843507422669,
+        "hard_probability_mass_mean": 0.10855879078046056,
+        "random_probability_mass_mean": 0.10835685847727247
+      },
+      {
+        "seed": 101,
+        "epoch": 2,
+        "condition": "uniform",
+        "hard_fraction_pooled": 0.9404230858289974,
+        "hard_fraction_per_tuple_mean": 0.8798896363092639,
+        "negative_mass_mean": 0.216124217933053,
+        "positive_probability_mean": 0.783875782066947,
+        "hard_probability_mass_mean": 0.20324820395098045,
+        "random_probability_mass_mean": 0.01287601398207255
+      }
+    ]
+  },
+  "CLINC150 + MiniLM": {
+    "weights": {
+      "vanilla": [
+        1.0,
+        1.0
+      ],
+      "sbcl": [
+        0.004530147517322303,
+        1.9954698524826777
+      ],
+      "uniform": [
+        0.020806854714432596,
+        0.020806854714432596
+      ]
+    },
+    "diagnostics": {
+      "vanilla": {
+        "hard_fraction_pooled": 0.9510383877787603,
+        "hard_fraction_per_tuple_mean": 0.8863206184629037,
+        "negative_mass_mean": 0.33816112386435454,
+        "positive_probability_mean": 0.6618388761356454,
+        "hard_probability_mass_mean": 0.3216042100494094,
+        "random_probability_mass_mean": 0.01655691381494521
+      },
+      "sbcl": {
+        "hard_fraction_pooled": 0.5,
+        "hard_fraction_per_tuple_mean": 0.39048502808244756,
+        "negative_mass_mean": 0.11159265863615896,
+        "positive_probability_mean": 0.8884073413638409,
+        "hard_probability_mass_mean": 0.05579632931807948,
+        "random_probability_mass_mean": 0.05579632931807948
+      },
+      "uniform": {
+        "hard_fraction_pooled": 0.978500061314291,
+        "hard_fraction_per_tuple_mean": 0.8863206184629037,
+        "negative_mass_mean": 0.11159265863615893,
+        "positive_probability_mean": 0.8884073413638409,
+        "hard_probability_mass_mean": 0.10919342331770626,
+        "random_probability_mass_mean": 0.0023992353184526852
+      }
+    },
+    "hard_fraction_residual": 0.0,
+    "uniform_negative_mass_residual": -2.7755575615628914e-17,
+    "sbcl_root": {
+      "converged": true,
+      "iterations": 15,
+      "bracket": [
+        1e-12,
+        1.999999999999
+      ]
+    },
+    "uniform_logc_root": {
+      "converged": true,
+      "iterations": 13,
+      "bracket": [
+        -40,
+        40
+      ]
+    },
+    "calibration_tuples": 150000,
+    "temperature": 0.05,
+    "training_only": true,
+    "initial_model_state_sha256": "19015e05aed626123c0bfd747aa69c3a079f71fa11652a2134c93db4fc8479fb",
+    "frozen_index_sha256": "8fc49ef8a4b3d478e415abc9b2cd30ea3edbddfddfa54d0a899dcce3ac7801b9",
+    "train_sha256": "68b5eef8811dd517aabd10a2cfdb11865760f629e9c370435f62996925990555",
+    "tuple_fingerprints": [
+      {
+        "seed": 13,
+        "file_sha256": "c787fc2d4826ec428dfb8b2ed51fb0d25d2f767c1bf4535168cb2e18a3099ab5",
+        "content_sha256": "83b11270b3d6fe94e44367558da6a6d0ddf0fc310794439d3a2e70853a1e3564"
+      },
+      {
+        "seed": 29,
+        "file_sha256": "80b2ab783ce6bb6e3c66e5ee2c164630aea2f3c72f74f9257b68c696ed5825dd",
+        "content_sha256": "4ef0744423ae0efd21cec6459e127beaef43ac3197368d010e5b12b9c8bfa6f4"
+      },
+      {
+        "seed": 43,
+        "file_sha256": "50a611fbe14fb6ba451a74c6808c38322b0b97b8bca3e4fbc775fc7ea40eec8b",
+        "content_sha256": "d0889987e594e1ea734abca53f0cbe9d95c7834f9b90168730bb6d39820009b3"
+      },
+      {
+        "seed": 71,
+        "file_sha256": "c8b84812da52425386ec7b78e8835e633142a6852b504fada5e77812b7ebbca5",
+        "content_sha256": "3425f5bd330c6fdbf1a3cd7752610185eb0a95c52e58a6f4cabf14087407d164"
+      },
+      {
+        "seed": 101,
+        "file_sha256": "aa75efb574fea2e6f423458f101ac78db173f401b52bc473cc701ee19b64d6a6",
+        "content_sha256": "cb3a7934e4296ee0ab9e01a9c1b9298ef50f8059b7e4a5f5a1f8690ca19bf7cb"
+      }
+    ],
+    "logits_sha256": "faec910ed9d62c25bde81cd98a0a09195b56eb28deb8349a08c23f9642679a0d",
+    "procedure": "Exact Phase5 solve/measures functions;5seeds×2epochs×15000anchors; FP32Frozen embeddings,float64 dots/roots; targetpooledhard.5,wh+wr2,positive1; Uniformmatchesinitialmeannegative mass only"
+  },
+  "Banking77 + MPNet": {
+    "weights": {
+      "vanilla": [
+        1.0,
+        1.0
+      ],
+      "sbcl": [
+        0.014157415967462032,
+        1.985842584032538
+      ],
+      "uniform": [
+        0.05030477811931265,
+        0.05030477811931265
+      ]
+    },
+    "diagnostics": {
+      "vanilla": {
+        "hard_fraction_pooled": 0.9237184189785567,
+        "hard_fraction_per_tuple_mean": 0.8826432642470838,
+        "negative_mass_mean": 0.4407671585814603,
+        "positive_probability_mean": 0.5592328414185397,
+        "hard_probability_mass_mean": 0.40714474286253727,
+        "random_probability_mass_mean": 0.033622415718923035
+      },
+      "sbcl": {
+        "hard_fraction_pooled": 0.5000000000000001,
+        "hard_fraction_per_tuple_mean": 0.49580602952139646,
+        "negative_mass_mean": 0.2044589017116452,
+        "positive_probability_mean": 0.7955410982883548,
+        "hard_probability_mass_mean": 0.10222945085582262,
+        "random_probability_mass_mean": 0.1022294508558226
+      },
+      "uniform": {
+        "hard_fraction_pooled": 0.9408697255743302,
+        "hard_fraction_per_tuple_mean": 0.8826432642470838,
+        "negative_mass_mean": 0.20445890171164519,
+        "positive_probability_mean": 0.7955410982883548,
+        "hard_probability_mass_mean": 0.19236919074466455,
+        "random_probability_mass_mean": 0.01208971096698065
+      }
+    },
+    "hard_fraction_residual": 1.1102230246251565e-16,
+    "uniform_negative_mass_residual": -2.7755575615628914e-17,
+    "sbcl_root": {
+      "converged": true,
+      "iterations": 15,
+      "bracket": [
+        1e-12,
+        1.999999999999
+      ]
+    },
+    "uniform_logc_root": {
+      "converged": true,
+      "iterations": 13,
+      "bracket": [
+        -40,
+        40
+      ]
+    },
+    "training_only": true,
+    "calibration_tuples": 90000,
+    "initial_model_state_sha256": "9fae29e82e8876dae2c20589894bbef40bd54b69e20eeef4cc8730b524133685",
+    "initial_model_parameters": 109486464,
+    "encoder": "sentence-transformers/all-mpnet-base-v2",
+    "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+    "embedding_dimension": 768,
+    "frozen_index_sha256": "d7a2a3e2a0f17d91e8eed6e507d92b06686a74398ef4f13e2d59ce3f98c843a0",
+    "frozen_sidecar_sha256": "eea1748dced1a19886e72b987f53587dcc3cbe942a643b95fbe2d343f9d1479e",
+    "logits_sha256": "5729378e2d2240358fb47ebb336c167104b90940125f8ff573196995be65976e",
+    "tuple_fingerprints": [
+      {
+        "seed": 13,
+        "tuple_file_sha256": "0662a336028dfd4968ecb2fbd162b6a309c522c1e98ade54c26e6e9dfcb025e9",
+        "tuple_content_sha256": "30e88edbc7abaa90ee9821b8e3602ef075267e685ac5afb0f016ca0ebbe9f257"
+      },
+      {
+        "seed": 29,
+        "tuple_file_sha256": "1d1d236613f3e214826ac76e8f89f83f95d092e9226a79dea0b66be0e382f218",
+        "tuple_content_sha256": "0c8b9dff58d7af2d1bff5baf013795801c2fee4e17c27fcb846331281217006c"
+      },
+      {
+        "seed": 43,
+        "tuple_file_sha256": "5c63b69f35c6cf224314b21c5f62d4e04aad514efdf7f928e85c37d5c8c86d56",
+        "tuple_content_sha256": "1283a0d2b7ce864a1b88ef53b620401f65bce2bbd7962d424a41333be92e38d2"
+      },
+      {
+        "seed": 71,
+        "tuple_file_sha256": "e01139491df18773a6146bfd44c7d632aaab26792fbf1450d19d2d32d7cf4252",
+        "tuple_content_sha256": "d9b46f2cb23570bb093c00eb6138736581ce524e3842d9c12c46820e07cc1cba"
+      },
+      {
+        "seed": 101,
+        "tuple_file_sha256": "1fb4ecc5240d09eca8d2308ef1aa1d78f72a89ebc93791b8209b8c28dee39be0",
+        "tuple_content_sha256": "8980e027c43bac59e30d3e7b3da7423c279e92668d24d57bf23afd43d956de07"
+      }
+    ],
+    "train_sha256": "b06e26ac675513959a63135f11b94ea7786ed02da65db93a5650d8838cbc664b",
+    "procedure": "UnchangedPhase5solve/measures onMPNetFrozen training embeddings; no validation/test/calibration transfer"
+  },
+  "CLINC150 + MPNet": {
+    "weights": {
+      "vanilla": [
+        1.0,
+        1.0
+      ],
+      "sbcl": [
+        0.007963465661417956,
+        1.992036534338582
+      ],
+      "uniform": [
+        0.031697222993996965,
+        0.031697222993996965
+      ]
+    },
+    "diagnostics": {
+      "vanilla": {
+        "hard_fraction_pooled": 0.9455636867735311,
+        "hard_fraction_per_tuple_mean": 0.8746133079230436,
+        "negative_mass_mean": 0.2841406043690258,
+        "positive_probability_mean": 0.7158593956309743,
+        "hard_probability_mass_mean": 0.2686730374292353,
+        "random_probability_mass_mean": 0.015467566939790468
+      },
+      "sbcl": {
+        "hard_fraction_pooled": 0.49999999999999983,
+        "hard_fraction_per_tuple_mean": 0.4085351862306368,
+        "negative_mass_mean": 0.09387862526154221,
+        "positive_probability_mean": 0.9061213747384578,
+        "hard_probability_mass_mean": 0.046939312630771085,
+        "random_probability_mass_mean": 0.04693931263077112
+      },
+      "uniform": {
+        "hard_fraction_pooled": 0.9723960049146124,
+        "hard_fraction_per_tuple_mean": 0.8746133079230436,
+        "negative_mass_mean": 0.09387862526154221,
+        "positive_probability_mean": 0.9061213747384578,
+        "hard_probability_mass_mean": 0.09128720015119965,
+        "random_probability_mass_mean": 0.002591425110342567
+      }
+    },
+    "hard_fraction_residual": -1.6653345369377348e-16,
+    "uniform_negative_mass_residual": 0.0,
+    "sbcl_root": {
+      "converged": true,
+      "iterations": 15,
+      "bracket": [
+        1e-12,
+        1.999999999999
+      ]
+    },
+    "uniform_logc_root": {
+      "converged": true,
+      "iterations": 12,
+      "bracket": [
+        -40,
+        40
+      ]
+    },
+    "training_only": true,
+    "calibration_tuples": 150000,
+    "initial_model_state_sha256": "9fae29e82e8876dae2c20589894bbef40bd54b69e20eeef4cc8730b524133685",
+    "frozen_index_sha256": "484264ea77fe2ce5d584252c513b9b3ab62e5a96b44174bd0780a3de55cc81ce",
+    "logits_sha256": "8eb9dcfc7895b2295a92fa0f7ed7f356563dd52fd1416e648b0fcb6f52bef675",
+    "tuple_fingerprints": [
+      {
+        "seed": 13,
+        "file_sha256": "c787fc2d4826ec428dfb8b2ed51fb0d25d2f767c1bf4535168cb2e18a3099ab5",
+        "content_sha256": "83b11270b3d6fe94e44367558da6a6d0ddf0fc310794439d3a2e70853a1e3564"
+      },
+      {
+        "seed": 29,
+        "file_sha256": "80b2ab783ce6bb6e3c66e5ee2c164630aea2f3c72f74f9257b68c696ed5825dd",
+        "content_sha256": "4ef0744423ae0efd21cec6459e127beaef43ac3197368d010e5b12b9c8bfa6f4"
+      },
+      {
+        "seed": 43,
+        "file_sha256": "50a611fbe14fb6ba451a74c6808c38322b0b97b8bca3e4fbc775fc7ea40eec8b",
+        "content_sha256": "d0889987e594e1ea734abca53f0cbe9d95c7834f9b90168730bb6d39820009b3"
+      },
+      {
+        "seed": 71,
+        "file_sha256": "c8b84812da52425386ec7b78e8835e633142a6852b504fada5e77812b7ebbca5",
+        "content_sha256": "3425f5bd330c6fdbf1a3cd7752610185eb0a95c52e58a6f4cabf14087407d164"
+      },
+      {
+        "seed": 101,
+        "file_sha256": "aa75efb574fea2e6f423458f101ac78db173f401b52bc473cc701ee19b64d6a6",
+        "content_sha256": "cb3a7934e4296ee0ab9e01a9c1b9298ef50f8059b7e4a5f5a1f8690ca19bf7cb"
+      }
+    ],
+    "encoder": "sentence-transformers/all-mpnet-base-v2",
+    "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+    "train_sha256": "68b5eef8811dd517aabd10a2cfdb11865760f629e9c370435f62996925990555",
+    "utc": "2026-12-14T03:17:12.889806+00:00"
+  }
+}

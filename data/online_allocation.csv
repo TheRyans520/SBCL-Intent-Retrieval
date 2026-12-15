@@ -1,0 +1,13 @@
+setting,condition,hard_count_fraction,actual_online_pooled_hard_fraction,actual_online_tuple_mean_hard_fraction,actual_online_negative_mass,source
+Banking77 + MiniLM,vanilla,0.5,0.847253947189926,0.7790978765699599,0.2773814167314105,Phase5_Experiments/tables/online_global_mass_by_condition_scope.csv
+Banking77 + MiniLM,sbcl,0.5,0.2867996130235879,0.3967556756324238,0.1053602685941589,Phase5_Experiments/tables/online_global_mass_by_condition_scope.csv
+Banking77 + MiniLM,uniform,0.5,0.79809725664825,0.7425386028342776,0.0692969030398461,Phase5_Experiments/tables/online_global_mass_by_condition_scope.csv
+CLINC150 + MiniLM,sbcl,0.5,0.3330373207455746,0.3857240254875024,0.0312195193311928,Phase6A_CLINC150/online_global_summary.json
+CLINC150 + MiniLM,uniform,0.5,0.8989552982547278,0.7875224986235301,0.0219527262094864,Phase6A_CLINC150/online_global_summary.json
+CLINC150 + MiniLM,vanilla,0.5,0.9169169983580676,0.7939331902599335,0.1141354358829029,Phase6A_CLINC150/online_global_summary.json
+Banking77 + MPNet,sbcl,0.5,0.2912975519694487,0.4218493048628171,0.0683190401582047,Phase6C_MPNet/ONLINE_GLOBAL_SUMMARY.json
+Banking77 + MPNet,uniform,0.5,0.8239924631115222,0.7570686164273156,0.0466608256171146,Phase6C_MPNet/ONLINE_GLOBAL_SUMMARY.json
+Banking77 + MPNet,vanilla,0.5,0.8603187794726793,0.7761930814901987,0.1733609594940311,Phase6C_MPNet/ONLINE_GLOBAL_SUMMARY.json
+CLINC150 + MPNet,sbcl,0.5,0.3804321103967562,0.3997172670602799,0.0166522090911119,"Phase7B_CLINC_MPNet/tables/online_source_metrics.csv; equal anchor counts, mass-weighted pooling"
+CLINC150 + MPNet,uniform,0.5,0.9129951496656921,0.7806167218526203,0.0135199516289944,"Phase7B_CLINC_MPNet/tables/online_source_metrics.csv; equal anchor counts, mass-weighted pooling"
+CLINC150 + MPNet,vanilla,0.5,0.9237516285392731,0.7810575637817383,0.04970183355162376,"Phase7B_CLINC_MPNet/tables/online_source_metrics.csv; equal anchor counts, mass-weighted pooling"
