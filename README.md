@@ -2,6 +2,8 @@
 
 **Calibrated source reweighting for contrastive intent retrieval.**
 
+[Research repository](https://github.com/TheRyans520/SBCL-Intent-Retrieval) · [Licensing](LICENSING.md) · [Reproduction](docs/REPRODUCTION.md)
+
 ## 1. Project Overview
 
 This project studies how the composition and probability allocation of explicit negatives shape sentence-embedding retrieval. We propose **Fixed Source-Balanced Contrastive Learning (Fixed SBCL)**, which calibrates separate hard and random source weights using frozen training embeddings, then keeps these weights fixed during fine-tuning.
@@ -103,7 +105,7 @@ Acquire the original corpora and pinned pretrained assets separately; they are n
     paper/              Public manuscript text and bibliography, without student IDs
     docs/               Reproduction and implementation provenance
 
-Historical report-generation strings such as pending, draft or review can occur inside preserved implementation snapshots; they describe their original phase and are not current approval claims. [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) records external-resource attribution. The repository license will be set only with team confirmation.
+Historical report-generation strings such as pending, draft or review can occur inside preserved implementation snapshots; they describe their original phase and are not current approval claims. [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) records external-resource attribution. Team software is [MIT licensed](LICENSE); team paper, figures and numerical research materials use [CC BY 4.0](LICENSE-CC-BY-4.0.md). See [licensing scope](LICENSING.md).
 
 ## 10. Citation and Contributors
 

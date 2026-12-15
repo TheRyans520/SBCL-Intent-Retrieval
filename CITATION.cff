@@ -19,3 +19,9 @@ keywords:
   - contrastive learning
   - intent retrieval
   - negative sampling
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/TheRyans520/SBCL-Intent-Retrieval"
+url: "https://github.com/TheRyans520/SBCL-Intent-Retrieval"
+date-released: 2026-12-15
